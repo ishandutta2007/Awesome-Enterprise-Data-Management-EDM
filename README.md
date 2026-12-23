@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Enterprise Data Management Cloud (EDMCS)](https://oracle.com)**  
-
-  Cloud enterprise data governance and reference data management platform managing complex hierarchies, charts of accounts, cost centers, and cross-application metadata synchronization.
-
-
-
-- **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)**  
-
-  Comprehensive cloud data management suite powered by CLAIRE AI uniting Master Data Management (MDM), Data Governance & Catalog, Data Quality, and Cloud Data Integration.
-
-
-
-- **[Collibra Data Intelligence Platform](https://collibra.com)**  
-
-  Enterprise data governance, active metadata catalog, data lineage, and data privacy platform providing business glossaries, stewardship workflows, and AI governance policies.
-
-
-
-- **[Reltio](https://reltio.com)**  
-
-  Cloud-native, real-time Master Data Management (MDM) SaaS utilizing a graph-enabled architecture to unify customer, product, and supplier golden records in milliseconds.
-
-
-
-- **[Qlik Talend Cloud (Data Quality & Governance)](https://qlik.com)**  
-
-  Enterprise data management platform combining automated data quality profiling, Talend Trust Score™, data cataloging, and self-service data preparation.
-
-
-
-- **[Profisee](https://profisee.com)**  
-
-  Multi-domain Master Data Management platform tightly integrated with Microsoft Purview and Azure to enforce matching, survivorship, and golden-record governance at scale.
-
-
-
-- **[Semarchy xDM](https://semarchy.com)**  
-
-  Intelligent Data Hub and collaborative MDM platform uniting master data governance, reference data management, data quality, and workflow-driven stewardship.
-
-
-
-- **[Ataccama ONE](https://ataccama.com)**  
-
-  AI-powered unified data management platform combining automated data quality, Master Data Management, reference data, data catalog, and lineage in a single fabric.
-
-
-
-- **[Stibo Systems STEP](https://stibosystems.com)**  
-
-  Enterprise multi-domain Master Data Management and Product Information Management (PIM) platform connecting product, supplier, customer, and location data across global supply chains.
-
-
-
-- **[Alation](https://alation.com)**  
-
-  Enterprise data intelligence and active data catalog platform featuring behavioral usage analysis, automated lineage, policy management, and AI-assisted data discovery.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Enterprise Data Management Cloud (EDMCS)](https://oracle.com)** | Cloud enterprise data governance and reference data management platform managing complex hierarchies, charts of accounts, cost centers, and cross-application metadata synchronization. | ~$500/named user/month (25-user minimum via EPM Enterprise Cloud; 5,000-record cap) | 30-day Oracle Cloud Free Tier ($300 credit for infrastructure; no self-serve EDMCS trial; PoC via sales) | ~$67.36B annual revenue (FY2026) |
+| **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)** | Comprehensive cloud data management suite powered by CLAIRE AI uniting Master Data Management (MDM), Data Governance & Catalog, Data Quality, and Cloud Data Integration. | ~$80,000–$131,760/yr (120 IPUs/month baseline on AWS Marketplace) | Informatica Free Data Loader ($0 for basic ingestion); 30-day free trial for Cloud Data Integration & Data Quality | ~$1.65B–$1.68B annual revenue (2025) |
+| **[Qlik Talend Cloud (Data Quality & Governance)](https://qlik.com)** | Enterprise data management platform combining automated data quality profiling, Talend Trust Score™, data cataloging, and self-service data preparation. | ~$6,000/yr (Starter Edition, up to ~50GB/month) | 14-day free trial (no credit card required; no permanent free tier) | ~$650M–$670M est. annual revenue |
+| **[Collibra Data Intelligence Platform](https://collibra.com)** | Enterprise data governance, active metadata catalog, data lineage, and data privacy platform providing business glossaries, stewardship workflows, and AI governance policies. | ~$170,000/yr (baseline cloud marketplace tier) | Guided demo / private marketplace offer via sales only (no self-serve free trial) | $5.25B valuation |
+| **[Stibo Systems STEP](https://stibosystems.com)** | Enterprise multi-domain Master Data Management and Product Information Management (PIM) platform connecting product, supplier, customer, and location data across global supply chains. | ~$300,000+/yr (median enterprise software license estimate) | Guided sandbox / PoC evaluation via sales only (no self-serve free trial) | ~$190M+ annual revenue (DKK 1.311B, Stibo Software Group) |
+| **[Reltio](https://reltio.com)** | Cloud-native, real-time Master Data Management (MDM) SaaS utilizing a graph-enabled architecture to unify customer, product, and supplier golden records in milliseconds. | ~$200,000/yr (volume-based enterprise contract) | Guided PoC / demo via sales only (no self-serve free trial) | ~$140M–$185M ARR ($1.7B valuation; acquired by SAP in Mar 2026) |
+| **[Alation](https://alation.com)** | Enterprise data intelligence and active data catalog platform featuring behavioral usage analysis, automated lineage, policy management, and AI-assisted data discovery. | ~$60,000/yr (base marketplace subscription; typical $140K–$200K/yr) | Guided PoC / sandbox via sales only (no self-serve free trial) | $100M+ ARR ($1.7B+ valuation) |
+| **[Ataccama ONE](https://ataccama.com)** | AI-powered unified data management platform combining automated data quality, Master Data Management, reference data, data catalog, and lineage in a single fabric. | ~$90,000/yr (entry-level enterprise contract) | Guided Demo Hub & scoped PoC via sales only (no self-serve free trial) | ~$50M–$100M+ est. annual revenue ($550M valuation) |
+| **[Profisee](https://profisee.com)** | Multi-domain Master Data Management platform tightly integrated with Microsoft Purview and Azure to enforce matching, survivorship, and golden-record governance at scale. | <$200,000/yr (quote-based, volume-priced below top-tier enterprise MDM) | Guided demo / PoC via sales or Azure Marketplace only (no self-serve free trial) | ~$25M–$28M est. ARR (~$134M–$188M est. valuation) |
+| **[Semarchy xDM](https://semarchy.com)** | Intelligent Data Hub and collaborative MDM platform uniting master data governance, reference data management, data quality, and workflow-driven stewardship. | ~$9,900/yr (starter cloud marketplace tier, ~50k golden records) | 30-day free trial (cloud or on-premises) | ~$20M–$35M est. ARR |
 
 
 
