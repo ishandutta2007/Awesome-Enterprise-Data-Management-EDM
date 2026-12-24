@@ -5,7 +5,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Management-EDM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Management-EDM?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Management-EDM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Management-EDM?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Management-EDM/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Enterprise-Data-Management-EDM?style=flat-square" alt="GitHub forks"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -58,81 +58,81 @@ The global **Enterprise Data Management (EDM)** market is estimated at **$123 bi
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source collaborative database platform widely deployed by data stewards to manage Reference Data Management (RDM) lookup tables, approval workflows, and audit histories.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source data platform and headless CMS enabling data teams to govern SQL databases, manage reference data, and build custom stewardship workflows.
 
-- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Flagship unified open-source metadata repository, data catalog, and governance platform featuring end-to-end column-level lineage, business glossaries, data quality profiling, and RBAC policies.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard open-source data transformation framework enabling analytics engineers to version-control SQL models, document data contracts, and run automated data quality tests.
 
-- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Extensible, stream-based open-source metadata platform originally created at LinkedIn for enterprise data discovery, federated governance, impact analysis, and schema/domain ownership.
 
-- **[Microsoft Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+- **[Microsoft Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Open-source context-aware PII detection, classification, and anonymization SDK helping data governance teams automatically discover and redact sensitive personal data.
 
-- **[OpenRefine (`OpenRefine/OpenRefine`)](https://github.com/OpenRefine/OpenRefine)** [![GitHub stars](https://img.shields.io/github/stars/OpenRefine/OpenRefine?style=social&color=white)](https://github.com/OpenRefine/OpenRefine/stargazers)  
+- **[OpenRefine (`OpenRefine/OpenRefine`)](https://github.com/OpenRefine/OpenRefine)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenRefine/OpenRefine?style=social&color=white)](https://github.com/OpenRefine/OpenRefine/stargazers)  
   Power-user open-source workbench for exploring, cleaning, clustering, reconciling against Wikidata/APIs, and transforming messy reference and master datasets.
 
-- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Industry-standard open-source data quality and validation framework enabling data stewards and engineers to codify automated schema, completeness, and statistical expectations.
 
-- **[Apache Iceberg (`apache/iceberg`)](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+- **[Apache Iceberg (`apache/iceberg`)](https://github.com/apache/iceberg)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   Open-source high-performance table format for huge analytic datasets providing ACID transactions, schema evolution, time travel, and foundational lakehouse governance.
 
-- **[CKAN (`ckan/ckan`)](https://github.com/ckan/ckan)** [![GitHub stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
+- **[CKAN (`ckan/ckan`)](https://github.com/ckan/ckan)** [![GitHub_Stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
   World's leading open-source enterprise and government data portal platform for cataloging, governing, versioning, and publishing trusted reference and analytical datasets.
 
-- **[Amundsen (`amundsen-io/amundsen`)](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+- **[Amundsen (`amundsen-io/amundsen`)](https://github.com/amundsen-io/amundsen)** [![GitHub_Stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
   Open-source data discovery and metadata engine originally built at Lyft for indexing tables, dashboards, and organizational data ownership with PageRank-style relevance search.
 
-- **[Dedupe (`dedupeio/dedupe`)](https://github.com/dedupeio/dedupe)** [![GitHub stars](https://img.shields.io/github/stars/dedupeio/dedupe?style=social&color=white)](https://github.com/dedupeio/dedupe/stargazers)  
+- **[Dedupe (`dedupeio/dedupe`)](https://github.com/dedupeio/dedupe)** [![GitHub_Stars](https://img.shields.io/github/stars/dedupeio/dedupe?style=social&color=white)](https://github.com/dedupeio/dedupe/stargazers)  
   Active-learning open-source Python library using machine learning to perform fuzzy matching, deduplication, and entity resolution across messy customer and vendor spreadsheets/databases.
 
-- **[Unity Catalog OSS (`unitycatalog/unitycatalog`)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+- **[Unity Catalog OSS (`unitycatalog/unitycatalog`)](https://github.com/unitycatalog/unitycatalog)** [![GitHub_Stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
   Open-source, multimodal catalog for data and AI providing unified governance, RBAC permissions, and open APIs across lakehouse engines.
 
-- **[Pimcore (`pimcore/pimcore`)](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
+- **[Pimcore (`pimcore/pimcore`)](https://github.com/pimcore/pimcore)** [![GitHub_Stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers)  
   Comprehensive open-source Master Data Management (MDM), Product Information Management (PIM), Digital Asset Management (DAM), and Customer Data Platform (CDP) suite.
 
-- **[Splink (`moj-analytical-services/splink`)](https://github.com/moj-analytical-services/splink)** [![GitHub stars](https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white)](https://github.com/moj-analytical-services/splink/stargazers)  
+- **[Splink (`moj-analytical-services/splink`)](https://github.com/moj-analytical-services/splink)** [![GitHub_Stars](https://img.shields.io/github/stars/moj-analytical-services/splink?style=social&color=white)](https://github.com/moj-analytical-services/splink/stargazers)  
   Ultra-fast, open-source probabilistic record linkage and entity deduplication library developed by the UK Ministry of Justice capable of linking 100M+ records across DuckDB, Spark, and PostgreSQL.
 
-- **[Soda Core (`sodadata/soda-core`)](https://github.com/sodadata/soda-core)** [![GitHub stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
+- **[Soda Core (`sodadata/soda-core`)](https://github.com/sodadata/soda-core)** [![GitHub_Stars](https://img.shields.io/github/stars/sodadata/soda-core?style=social&color=white)](https://github.com/sodadata/soda-core/stargazers)  
   Developer-friendly open-source data quality CLI and Python library using human-readable YAML checks (`SodaCL`) to continuously monitor data reliability across warehouses and lakes.
 
-- **[Elementary (`elementary-data/elementary`)](https://github.com/elementary-data/elementary)** [![GitHub stars](https://img.shields.io/github/stars/elementary-data/elementary?style=social&color=white)](https://github.com/elementary-data/elementary/stargazers)  
+- **[Elementary (`elementary-data/elementary`)](https://github.com/elementary-data/elementary)** [![GitHub_Stars](https://img.shields.io/github/stars/elementary-data/elementary?style=social&color=white)](https://github.com/elementary-data/elementary/stargazers)  
   Open-source data observability and anomaly detection platform built for dbt, providing automated lineage, schema change alerts, and data quality reporting.
 
-- **[Marquez (`MarquezProject/marquez`)](https://github.com/MarquezProject/marquez)** [![GitHub stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
+- **[Marquez (`MarquezProject/marquez`)](https://github.com/MarquezProject/marquez)** [![GitHub_Stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
   CNCF OpenLineage reference implementation and metadata server automatically collecting dataset and job provenance from Airflow, Dagster, Spark, dbt, and Flink.
 
-- **[Apache Atlas (`apache/atlas`)](https://github.com/apache/atlas)** [![GitHub stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
+- **[Apache Atlas (`apache/atlas`)](https://github.com/apache/atlas)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
   Enterprise-grade open-source metadata management and governance framework providing classification-based security tagging, data lineage, and glossary management for big data ecosystems.
 
-- **[Apache Polaris (`apache/polaris`)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+- **[Apache Polaris (`apache/polaris`)](https://github.com/apache/polaris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
   Vendor-neutral open-source Iceberg REST catalog providing unified multi-engine data governance, RBAC permissions, and credential vending.
 
-- **[Nessie (`projectnessie/nessie`)](https://github.com/projectnessie/nessie)** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers)  
+- **[Nessie (`projectnessie/nessie`)](https://github.com/projectnessie/nessie)** [![GitHub_Stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers)  
   Open-source transactional catalog for Apache Iceberg bringing Git-like branching, tagging, and atomic multi-table governance to enterprise data lakes.
 
-- **[Zingg (`zinggAI/zingg`)](https://github.com/zinggAI/zingg)** [![GitHub stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
+- **[Zingg (`zinggAI/zingg`)](https://github.com/zinggAI/zingg)** [![GitHub_Stars](https://img.shields.io/github/stars/zinggAI/zingg?style=social&color=white)](https://github.com/zinggAI/zingg/stargazers)  
   Scalable open-source Machine Learning entity resolution and record-linkage engine built on Apache Spark for deduplicating, matching, and building Master Data Management (MDM) golden records.
 
-- **[Apache Griffin (`apache/griffin`)](https://github.com/apache/griffin)** [![GitHub stars](https://img.shields.io/github/stars/apache/griffin?style=social&color=white)](https://github.com/apache/griffin/stargazers)  
+- **[Apache Griffin (`apache/griffin`)](https://github.com/apache/griffin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/griffin?style=social&color=white)](https://github.com/apache/griffin/stargazers)  
   Open-source big data quality solution built on Apache Spark supporting real-time and batch accuracy, completeness, timeliness, and profiling metrics across enterprise datasets.
 
-- **[Akeneo PIM Community Edition (`akeneo/pim-community-dev`)](https://github.com/akeneo/pim-community-dev)** [![GitHub stars](https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white)](https://github.com/akeneo/pim-community-dev/stargazers)  
+- **[Akeneo PIM Community Edition (`akeneo/pim-community-dev`)](https://github.com/akeneo/pim-community-dev)** [![GitHub_Stars](https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white)](https://github.com/akeneo/pim-community-dev/stargazers)  
   Leading open-source Product Information Management (PIM) and product master data platform centralizing product attributes, taxonomies, and multi-channel enrichment.
 
-- **[Egeria (`odpi/egeria`)](https://github.com/odpi/egeria)** [![GitHub stars](https://img.shields.io/github/stars/odpi/egeria?style=social&color=white)](https://github.com/odpi/egeria/stargazers)  
+- **[Egeria (`odpi/egeria`)](https://github.com/odpi/egeria)** [![GitHub_Stars](https://img.shields.io/github/stars/odpi/egeria?style=social&color=white)](https://github.com/odpi/egeria/stargazers)  
   LF AI & Data open-source metadata and governance standard providing open APIs and automated connectors to synchronize metadata and glossaries across heterogeneous enterprise catalogs.
 
 ---
